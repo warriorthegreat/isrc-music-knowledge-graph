@@ -1,0 +1,27 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Excel temporary lock files & backup snapshots
+~$*.xlsx
+~$*.xls
+*_backup.xlsx
+*_pre_merge_backup.xlsx
+
+# Sensitive credentials (NEVER commit Neo4j passwords or AuraDB keys)
+Neo4j-*.txt
+.env
+*.secret
+
+# Private full datasets (keep only sample_data/ tracked in Git)
+data_private/
+full_data/
+raw_full/

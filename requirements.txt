@@ -1,0 +1,12 @@
+# Core data processing
+pandas>=2.0.0
+openpyxl>=3.1.0
+xlrd>=2.0.1
+
+# Web scraping (Stage 1)
+selenium>=4.15.0
+webdriver-manager>=4.0.0
+
+# Fuzzy entity matching & authority control QA (Stages 2 & 3)
+thefuzz>=0.22.1
+rapidfuzz>=3.6.0
